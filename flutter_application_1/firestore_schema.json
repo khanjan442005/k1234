@@ -1,0 +1,49 @@
+{
+  "users": {
+    "description": "Users collection",
+    "fields": {
+      "id": "string",
+      "phone": "string",
+      "balance": "number",
+      "kycStatus": "string"
+    },
+    "sample": {
+      "id": "user123",
+      "phone": "+919876543210",
+      "balance": 100,
+      "kycStatus": "pending"
+    }
+  },
+  "contests": {
+    "description": "Contests collection",
+    "fields": {
+      "id": "string",
+      "title": "string",
+      "entryFee": "number",
+      "prizePool": "number",
+      "status": "string"
+    },
+    "sample": {
+      "id": "contest101",
+      "title": "India vs Aus Contest",
+      "entryFee": 10,
+      "prizePool": 100,
+      "status": "open"
+    }
+  },
+  "joined": {
+    "description": "Joined contests collection",
+    "fields": {
+      "userId": "string",
+      "contestId": "string",
+      "team": "array",
+      "score": "number"
+    },
+    "sample": {
+      "userId": "user123",
+      "contestId": "contest101",
+      "team": ["player1", "player2", "player3"],
+      "score": 85
+    }
+  }
+}

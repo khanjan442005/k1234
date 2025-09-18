@@ -1,0 +1,4 @@
+[
+  {"id": 101, "title": "India vs Aus Contest", "entryFee": 10, "prizePool": 100, "status": "open"},
+  {"id": 102, "title": "IPL Fantasy", "entryFee": 20, "prizePool": 200, "status": "open"}
+]
